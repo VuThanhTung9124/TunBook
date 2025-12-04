@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Nửa trái -->
+    <path
+        android:fillColor="#B07A3F"
+        android:pathData="M3,4c0,0 5,-1 9,1v14c-4,-2 -9,-1 -9,-1V4z"/>
+
+    <!-- Nửa phải -->
+    <path
+        android:fillColor="#D4A46A"
+        android:pathData="M21,4c0,0 -5,-1 -9,1v14c4,-2 9,-1 9,-1V4z"/>
+
+    <!-- Gạch trang -->
+    <path
+        android:strokeWidth="1"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M9,8h3M9,11h3M9,14h3" />
+
+    <path
+        android:strokeWidth="1"
+        android:strokeColor="#FFFFFF"
+        android:pathData="M12,8h3M12,11h3M12,14h3" />
+</vector>

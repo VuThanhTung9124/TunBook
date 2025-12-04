@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="18dp"
+    app:cardElevation="6dp"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="0dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- VÙNG ẢNH / HEADER -->
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:background="#E6E9F2"
+            android:padding="8dp">
+
+            <!-- HÀNG NÚT TRÊN CÙNG -->
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:id="@+id/btnFavorite"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:padding="6dp"
+                    android:background="@drawable/bg_circle_white"
+                    android:src="@android:drawable/btn_star_big_off"
+                app:tint="#AAAAAA" />                              <!-- ⭐ MÀU XÁM -->
+
+
+                <ImageView
+                    android:id="@+id/btnEdit"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_marginRight="8dp"
+                    android:padding="6dp"
+                    android:background="@drawable/bg_circle_white"
+                    android:src="@android:drawable/ic_menu_edit"
+                    app:tint="#4CAF50" />
+
+                <ImageView
+                    android:id="@+id/btnDelete"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:padding="6dp"
+                    android:background="@drawable/bg_circle_white"
+                    android:src="@android:drawable/ic_menu_delete"
+                    app:tint="#E53935" />
+            </LinearLayout>
+
+            <!-- Tên sách ngay dưới ảnh -->
+            <TextView
+                android:id="@+id/tvTitleTop"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tên sách"
+                android:textStyle="bold"
+                android:textColor="#333"
+                android:textSize="15sp"
+                android:layout_centerInParent="true"/>
+        </RelativeLayout>
+
+
+        <!-- THÔNG TIN SÁCH -->
+        <LinearLayout
+            android:orientation="vertical"
+            android:padding="14dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tên sách"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#222" />
+
+            <TextView
+                android:id="@+id/tvAuthor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tác giả"
+                android:layout_marginTop="4dp"
+                android:textSize="13sp"
+                android:textColor="#555" />
+
+            <TextView
+                android:id="@+id/tvCategory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Thể loại"
+                android:layout_marginTop="2dp"
+                android:textSize="13sp"
+                android:textColor="#777" />
+
+            <TextView
+                android:id="@+id/tvPrice"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Giá: $0"
+                android:layout_marginTop="6dp"
+                android:textStyle="bold"
+                android:textSize="15sp"
+                android:textColor="#4A6CF7" />
+
+            <!-- NÚT XEM NGAY -->
+            <Button
+                android:id="@+id/btnView"
+                android:layout_width="match_parent"
+                android:layout_height="42dp"
+                android:text="Xem ngay"
+                android:textColor="@android:color/white"
+                android:textSize="15sp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_button_primary"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

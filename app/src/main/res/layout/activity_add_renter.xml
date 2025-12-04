@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <EditText
+        android:id="@+id/edtName"
+        android:hint="Họ và tên"
+        android:background="#EEEEEE"
+        android:padding="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/edtPhone"
+        android:hint="Số điện thoại"
+        android:layout_marginTop="12dp"
+        android:inputType="phone"
+        android:background="#EEEEEE"
+        android:padding="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/edtAddress"
+        android:hint="Địa chỉ"
+        android:layout_marginTop="12dp"
+        android:background="#EEEEEE"
+        android:padding="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/edtStart"
+        android:hint="Ngày bắt đầu (dd/MM/yyyy)"
+        android:layout_marginTop="12dp"
+        android:background="#EEEEEE"
+        android:padding="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/edtEnd"
+        android:hint="Ngày kết thúc (dd/MM/yyyy)"
+        android:layout_marginTop="12dp"
+        android:background="#EEEEEE"
+        android:padding="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnSaveRenter"
+        android:text="Lưu"
+        android:layout_marginTop="18dp"
+        android:backgroundTint="#4CAF50"
+        android:textColor="#FFF"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"/>
+</LinearLayout>

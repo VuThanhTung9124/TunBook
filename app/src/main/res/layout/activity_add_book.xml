@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#FFFFFF"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <EditText
+        android:id="@+id/edtTitle"
+        android:hint="Tên sách"
+        android:padding="12dp"
+        android:background="#F2F2F2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/edtAuthor"
+        android:hint="Tác giả"
+        android:padding="12dp"
+        android:background="#F2F2F2"
+        android:layout_marginTop="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Spinner
+        android:id="@+id/spCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:padding="12dp"
+        android:background="#F2F2F2"/>
+
+    <EditText
+        android:id="@+id/edtPrice"
+        android:hint="Giá"
+        android:inputType="numberDecimal"
+        android:padding="12dp"
+        android:background="#F2F2F2"
+        android:layout_marginTop="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <!-- ⭐ NÚT LƯU + HỦY -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button
+            android:id="@+id/btnCancel"
+            android:text="Hủy"
+            android:layout_weight="1"
+            android:backgroundTint="#E53935"
+            android:textColor="#FFF"
+            android:layout_width="0dp"
+            android:layout_height="50dp"/>
+
+        <View
+            android:layout_width="12dp"
+            android:layout_height="0dp"/>
+
+        <Button
+            android:id="@+id/btnSave"
+            android:text="Lưu"
+            android:layout_weight="1"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#FFF"
+            android:layout_width="0dp"
+            android:layout_height="50dp"/>
+
+    </LinearLayout>
+
+</LinearLayout>

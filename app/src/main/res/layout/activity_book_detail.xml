@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F5F6FA">
+    <!-- NÚT QUAY LẠI -->
+    <ImageView
+        android:id="@+id/btnBack"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@drawable/ic_back"
+        android:padding="6dp"
+        android:background="@drawable/bg_card"
+        android:elevation="3dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:layout_marginBottom="10dp"/>
+
+
+    <!-- THÔNG TIN SÁCH -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@drawable/bg_card"
+        android:elevation="4dp">
+
+        <TextView
+            android:id="@+id/tvDetailTitle"
+            android:text="Tên sách"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/tvDetailAuthor"
+            android:text="Tác giả"
+            android:layout_marginTop="4dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/tvDetailCategory"
+            android:text="Thể loại"
+            android:layout_marginTop="4dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:id="@+id/tvDetailPrice"
+            android:text="$100"
+            android:textStyle="bold"
+            android:textColor="#673AB7"
+            android:layout_marginTop="6dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <!-- DANH SÁCH NGƯỜI THUÊ -->
+    <TextView
+        android:text="Danh sách người thuê"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:layout_marginTop="20dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- Ô TÌM KIẾM + NÚT TÌM -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="10dp">
+
+        <EditText
+            android:id="@+id/edtSearchRenter"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Nhập số điện thoại cần tìm..."
+            android:padding="12dp"
+            android:background="@drawable/bg_card"
+            android:drawablePadding="10dp"/>
+
+        <Button
+            android:id="@+id/btnSearchRenter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tìm"
+            android:layout_marginLeft="10dp"
+            android:padding="12dp"
+            android:background="@drawable/bg_round"
+            android:textColor="#FFFFFF"/>
+    </LinearLayout>
+
+
+    <ListView
+        android:id="@+id/listRenters"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:dividerHeight="10dp"/>
+
+    <!-- NÚT THÊM -->
+    <ImageView
+        android:id="@+id/btnAddRenter"
+        android:src="@drawable/ic_add"
+        android:layout_gravity="end"
+        android:padding="14dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_round"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+</LinearLayout>
